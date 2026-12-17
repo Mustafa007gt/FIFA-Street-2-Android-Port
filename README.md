@@ -37,7 +37,7 @@ No external emulator required!
 
 **FIFA STREET 2 V1.0 AndrPort**
 
-[⬇️ DOWNLOAD APK – GitHub Releases](https://github.com/Mustafa007gt/FIFA-Street-2-Android-Port/releases/tag/v1.0)
+[⬇️ DOWNLOAD APK – GitHub Releases](https://github.com/Mustafa007gt/FIFA-Street-2-Android-Port/releases/tag/V1.0)
 
 ## 📢 More Games & Apps
 
