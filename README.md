@@ -60,10 +60,4 @@ This is an unofficial fan-made project and is not affiliated with, endorsed by, 
 
 FIFA Street 2 and its original assets belong to their respective copyright holders.
 
-This repository does not distribute the original game files.
-
----
-
-\<p align="center">   \*\*MUSTAFA GAMERZ\*\* \</p>
-
-\<p align="center">   Games • Apps • Emulators \</p>
+This repository does not distribute the original game file
